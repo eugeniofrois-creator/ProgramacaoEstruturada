@@ -31,6 +31,10 @@ saldo += 5000
 
 print(nome, "tem", idade, "anos e mede", altura, "metros de altura e tem um saldo de R$", saldo)
 
+saldo -= 367
+
+print(nome, "tem", idade, "anos e mede", altura, "metros de altura e tem um saldo de R$", saldo)
+
 '''
 print(nome)
 print(idade)
