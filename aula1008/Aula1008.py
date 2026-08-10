@@ -16,7 +16,7 @@ atenção não desisti
 '''Conjuto de Caracteres a-z; A-Z; 0-9; !@#$%^&*()_+[]{};:'",.<>/?\|'~ 
 
 '''
-
+'''
 nome = "Eugenio Carlos"
 
 idade = 28 #integer - nº inteiro
@@ -34,7 +34,7 @@ print(nome, "tem", idade, "anos e mede", altura, "metros de altura e tem um sald
 saldo -= 367
 
 print(nome, "tem", idade, "anos e mede", altura, "metros de altura e tem um saldo de R$", saldo)
-
+'''
 '''
 print(nome)
 print(idade)
@@ -53,3 +53,10 @@ exemplo = 1.1 #floot
 print(type(exemplo))
 
 '''
+nome = input("Qual o Seu Nome? ")
+
+idade = int(input("informe sua idade "))
+
+altura = float(input("informe sua altua "))
+
+print(nome, "tem", idade, "anos e mede", altura, "metros de altura")
